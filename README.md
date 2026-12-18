@@ -23,7 +23,7 @@ Erwan机场是一家新晋的翻墙服务提供商，提供多种协议支持，
 
 ![](https://discuss.logseq.com/uploads/default/original/3X/e/b/eb9ddaa29142e2a9fd8804a9f2b6895a1ed4c7f7.jpeg)
 
-### 2. 优信云云机场
+### 2. 优信云机场
 
 **[点击直达官网](https://affg.cc/uxin)**
 
